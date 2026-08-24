@@ -2,9 +2,9 @@
   "name": "suporte-tickets",
   "version": "1.0.0",
   "description": "API de gerenciamento de tickets de suporte.",
-  "main": "src/server.js",
+  "main": "./src/server.js",
   "scripts": {
-    "dev": "node --watch src/server.js"
+    "dev": "node --watch ./src/server.js"
   },
   "author": "Gustavo Teofilo",
   "license": "ISC",
