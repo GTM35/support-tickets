@@ -1,1 +1,14 @@
-{"tickets":[{"id":"6b2e3c83-0da6-4415-a8bb-704ca4cf5ea3","equipment":"Computador","description":"Computado não liga.","user_name":"Gustavo Teofilo","status":"closed","created_at":"2026-09-01T08:49:55.815Z","updated":"2026-09-01T08:49:55.815Z","solution":"Equipamento trocado!"},{"id":"13c70923-92b3-471e-bb8c-fd58f66619c7","equipment":"Computador","description":"Computado não liga.","user_name":"Gustavo Teofilo","status":"open","created_at":"2026-09-01T08:52:42.038Z","updated":"2026-09-01T08:52:42.038Z"},{"id":"f1b5f9a9-e4c0-46c6-a31e-511342ce046b","equipment":"Mouse","description":"Computado não liga.","user_name":"José","status":"closed","created_at":"2026-09-01T08:58:04.356Z","updated":"2026-09-01T08:58:23.467Z","solution":"Equipamento trocado!"}]}
+{
+  "tickets": [
+    {
+      "id": "6b2e3c83-0da6-4415-a8bb-704ca4cf5ea3",
+      "equipment": "Computador",
+      "description": "Computado não liga.",
+      "user_name": "Gustavo Teofilo",
+      "status": "closed",
+      "created_at": "2026-09-01T08:49:55.815Z",
+      "updated": "2026-09-01T08:49:55.815Z",
+      "solution": "Equipamento trocado!"
+    }
+  ]
+}
